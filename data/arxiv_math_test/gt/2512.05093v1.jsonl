@@ -1,0 +1,2 @@
+{"paper_id": "2512.05093v1", "gt_id": 0, "latex_gt": "\\begin{equation}\n    L_{\\rm line} = (1.04 \\times 10^{-3})\\,I_{\\rm obs}\\, \\nu_{\\rm rest}\\,D^{2}_{L}\\,(1+\\textit{z})^{-1} [L_{\\odot}],\n\\end{equation}"}
+{"paper_id": "2512.05093v1", "gt_id": 1, "latex_gt": "\\begin{equation}\n    L^{'}_{\\rm line} = (3.25 \\times 10^7)\\,I_{\\rm obs}\\,D^{2}_{L}\\,(1+\\textit{z})^{-3}\\, \\nu_{\\rm obs}^{-2} [\\rm K \\, km\\, s^{-1} pc^{-2}], \n\\end{equation}"}

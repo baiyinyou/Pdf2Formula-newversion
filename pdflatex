@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+exec apptainer exec \
+  /lunarc/nobackup/projects/lu2025-17-51/SmolLatexFormula/texlive.sif \
+  pdflatex "$@"

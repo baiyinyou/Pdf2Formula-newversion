@@ -1,0 +1,5 @@
+{"paper_id": "2512.05094v1", "gt_id": 0, "latex_gt": "\\begin{equation}\nq_t^{\\text{des}} = q^{\\text{default}} + c \\cdot \\text{clip}(a_t, -a^{\\text{clip}}, a^{\\text{clip}})\n\\end{equation}"}
+{"paper_id": "2512.05094v1", "gt_id": 1, "latex_gt": "\\begin{equation}\nT_t = K_p (q_t^{\\text{des}} - q_t) - K_d \\dot{q}_t\n\\end{equation}"}
+{"paper_id": "2512.05094v1", "gt_id": 2, "latex_gt": "\\begin{equation} \n\\mathcal{R}_t^{\\text{weighted}} = \\exp\\left(- \\sum_{j=1}^{n} w_j \\| p_{t,j} - p_{t,j}^{\\text{goal}} \\|_2^2 / \\sigma^2 \\right) \n\\end{equation}"}
+{"paper_id": "2512.05094v1", "gt_id": 3, "latex_gt": "\\begin{equation}\n\\mathcal{L}_{\\text{PPO-SYM}}(\\pi) = \\mathcal{L}_{\\text{PPO}}(\\pi) + \\lambda _{\\text{SYM}} \\mathcal{L}_{\\text{SYM}}(\\pi)\n\\end{equation}"}
+{"paper_id": "2512.05094v1", "gt_id": 4, "latex_gt": "\\begin{equation}\n\\beta_t^{\\text{sym}} = \\frac{\\pi(T_a(a_t) | T_s(s_t))}{\\pi_{\\text{old}}(a_t | s_t)}\n\\end{equation}"}

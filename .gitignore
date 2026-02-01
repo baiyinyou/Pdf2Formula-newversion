@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs and temp
+log/
+*.log
+*.err
+*.tar.gz
+
+# Large generated outputs
+outputs/
+
+# Model weights (download via README)
+models/repair_lora_*/
+models/Repair_improved_*/
+
+# Unsloth cache
+unsloth_compiled_cache/
+
+# Large datasets (keep arxiv_math_test for reproduction)
+data/arxiv_math/
+data/Pix2Tex_raw_dataset/
+data/train_dataset/
+data/testpdf/
+
+# Local config
+.env
+*.sif

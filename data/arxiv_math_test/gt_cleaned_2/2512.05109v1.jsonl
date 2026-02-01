@@ -1,0 +1,5 @@
+{"paper_id": "2512.05109v1", "gt_id": 0, "latex_gt": "\\begin{equation}\nH= -t \\sum_{\\langle i,j \\rangle} c^\\dagger_i c_j + \\sum_{i} V(\\vec{r}_i) c^\\dagger_i c_i.\n\\end{equation}"}
+{"paper_id": "2512.05109v1", "gt_id": 1, "latex_gt": "\\begin{equation}\n    \\rho_{a} (E) = \\biggl< \\frac{1}{N} \\sum^{N}_{j=1} \\; \\delta \\left( E-E_j \\right) \\: \\biggr>.\n\\end{equation}"}
+{"paper_id": "2512.05109v1", "gt_id": 2, "latex_gt": "\\begin{equation}\n\\rho^{i}_{\\rm loc} (E) = \\sum^{N}_{j=1} |\\langle E_j|i\\rangle|^2 \\: \\delta\\left( E-E_j\\right), \n\\end{equation}"}
+{"paper_id": "2512.05109v1", "gt_id": 3, "latex_gt": "\\begin{equation}\n\\rho^{n}_{t} (E) = \\exp\\left( \\frac{1}{p}\\sum^{p}_{i=1} \\bigl< \\ln \\rho^{i}_{\\rm loc} (E) \\bigr>  \\right). \n\\end{equation}"}
+{"paper_id": "2512.05109v1", "gt_id": 4, "latex_gt": "\\begin{equation}\nW \\int^{E_\\Lambda}_0  \\; \\frac{\\rho_a(E)}{\\tau^{-2}+E^2} \\; dE=1\n\\end{equation}"}

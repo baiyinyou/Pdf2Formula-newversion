@@ -1,0 +1,35 @@
+{"paper_id": "2512.05089v1", "gt_id": 0, "latex_gt": "\\[\nx = f(s,\\theta),\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 1, "latex_gt": "\\[\n\\mathcal{M} = \\{\\, f(s,\\theta) : s\\in\\mathcal{S},\\;\\theta \\in \\Theta \\,\\}\n\\subset C^0([0,T]).\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 2, "latex_gt": "\\[\n\\mathcal{M} \\subset B_\\infty(x_0,r)\n= \\{\\,x \\in C^0 : \\|x-x_0\\|_\\infty \\le r \\,\\}.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 3, "latex_gt": "\\[\nr := \\sup_{x\\in\\mathcal{M}} \\|x-x_0\\|_\\infty\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 4, "latex_gt": "\\[\n\\Phi : C^0([0,T]) \\to \\mathbb{R},\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 5, "latex_gt": "\\[\n\\sup_{x \\in \\mathcal{M}} |\\Phi(x) - N_\\varepsilon(x)| < \\varepsilon.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 6, "latex_gt": "\\[\nr = \\sup_{x\\in\\mathcal{M}} d_H(\\{x\\}, \\{x_0\\})\n= \\sup_{x\\in\\mathcal{M}} \\|x - x_0\\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 7, "latex_gt": "\\[\n\\hat{r}_n = \\max_{1\\le i \\le n} \\|f(s_i,\\theta_i) - x_0\\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 8, "latex_gt": "\\[\nd_H(\\{x\\}, \\mathcal{M}) < \\varepsilon,\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 9, "latex_gt": "\\[\nr = \\sup_{s,\\theta} \\| f(s,\\theta) - x_0 \\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 10, "latex_gt": "\\[\n\\hat{r}_n = \\max_{1 \\le i \\le n} \\| x_i - x_0 \\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 11, "latex_gt": "\\[\n\\hat r_n = \\max_{1 \\le i \\le n} \\|x_i - x_0\\|_\\infty\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 12, "latex_gt": "\\[\nr = \\sup_{x \\in \\mathcal{M}} \\|x - x_0\\|_\\infty,\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 13, "latex_gt": "\\[\n\\hat{r}_n = \\max_{1 \\le i \\le n} \\|x_i - x_0\\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 14, "latex_gt": "\\[\n\\hat r_n = \\max_{1 \\le i \\le n} \\|x_i - x_0\\|_\\infty,\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 15, "latex_gt": "\\[\n       d_n = \\|x_n - x_0\\|_\\infty\n    \\]"}
+{"paper_id": "2512.05089v1", "gt_id": 16, "latex_gt": "\\[\n        \\hat r_n = \\max(\\hat r_{n-1}, d_n)\n    \\]"}
+{"paper_id": "2512.05089v1", "gt_id": 17, "latex_gt": "\\[\n    \\text{if } d_n > \\hat r_{n-1} + \\delta \n       \\Rightarrow \\text{new variability detected}\n    \\]"}
+{"paper_id": "2512.05089v1", "gt_id": 18, "latex_gt": "\\[\nd_H(X_n, X_{n/2}), \\qquad\nr_{\\max}(X_n), \\qquad\n\\bar{r}(X_n), \\qquad\nV_{\\mathrm{bbox}}(X_n),\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 19, "latex_gt": "\\[\nd_H(X_n, X_{n/2}) \\approx 10^{-2}, \\qquad\nr_{\\max}(X_n) \\approx \\text{constant}, \\qquad\nV_{\\mathrm{bbox}}(X_n) \\approx \\text{constant}.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 20, "latex_gt": "\\[\nd_H(X^{\\mathrm{sim}}_n, X^{\\mathrm{sim}}_{n/2}) \\approx 10^{-2},\n\\qquad r_{\\max}(X^{\\mathrm{sim}}_n) \\approx \\text{constant}.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 21, "latex_gt": "\\[\nd_H(X_{\\mathrm{real}}, X_{\\mathrm{sim}}),\n\\qquad\nd_H(X_{\\mathrm{sim}}, X_{\\mathrm{real}}),\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 22, "latex_gt": "\\[\nd_H(\\mathrm{real} \\to \\mathrm{sim}) \\in [0.03,\\, 0.07],\n\\qquad\nd_H(\\mathrm{sim} \\to \\mathrm{real}) \\in [0.07,\\, 0.11].\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 23, "latex_gt": "\\[\n   |t_1 - t_2| < \\delta\n   \\quad\\Rightarrow\\quad\n   |f(s,\\theta)(t_1) - f(s,\\theta)(t_2)| < \\varepsilon.\n   \\]"}
+{"paper_id": "2512.05089v1", "gt_id": 24, "latex_gt": "\\[\n\\|x\\|_\\infty \\le R\n\\quad\\text{for all } x\\in\\mathcal{M}.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 25, "latex_gt": "\\[\n\\|x - x_0\\|_\\infty \\le \\|x\\|_\\infty + \\|x_0\\|_\\infty \\le 2R.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 26, "latex_gt": "\\[\nr = \\sup_{x\\in\\mathcal{M}} \\|x - x_0\\|_\\infty < \\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 27, "latex_gt": "\\[\n\\|x - y\\|_\\infty < \\delta \n\\quad\\Rightarrow\\quad\n|\\Phi(x) - \\Phi(y)| < \\varepsilon\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 28, "latex_gt": "\\[\n\\sup_{x\\in\\mathcal{M}} |\\Phi(x) - N_\\varepsilon(x)| < \\varepsilon.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 29, "latex_gt": "\\[\nr = \\sup_{x\\in\\mathcal{M}} \\|x - x_0\\|_\\infty\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 30, "latex_gt": "\\[\n\\hat{r}_n = \\max_{1\\le i \\le n} \\|f(s_i,\\theta_i) - x_0\\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 31, "latex_gt": "\\[\nf(s_{i_k},\\theta_{i_k}) \\to x^\\star.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 32, "latex_gt": "\\[\n\\|f(s_{i_k},\\theta_{i_k}) - x_0\\|_\\infty \\to \\|x^\\star - x_0\\|_\\infty = r.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 33, "latex_gt": "\\[\nd_H(\\{x\\},\\mathcal{M}) = \\inf_{y\\in\\mathcal{M}} \\|x-y\\|_\\infty.\n\\]"}
+{"paper_id": "2512.05089v1", "gt_id": 34, "latex_gt": "\\[\n\\|x - y\\|_\\infty < \\varepsilon,\n\\]"}

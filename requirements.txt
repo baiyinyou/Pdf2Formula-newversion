@@ -1,0 +1,21 @@
+torch>=1.9.0
+torchvision>=0.10.0
+Pillow>=8.0.0
+huggingface_hub>=0.16.0
+PyMuPDF>=1.22.0
+transformers>=4.20.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+pix2tex
+doclayout-yolo
+
+streamlit
+albumentations
+pydantic
+opencv-python-headless
+tqdm
+einops
+sentencepiece
+accelerate
+matplotlib
+python-Levenshtein  # optional: faster Levenshtein for benchmark (falls back to pure Python if absent)
